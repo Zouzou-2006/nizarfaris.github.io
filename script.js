@@ -1,4 +1,4 @@
-/* Nizar Faris — portfolio interactions. No dependencies. */
+/* Nizar A. Faris — portfolio interactions. No dependencies. */
 (() => {
   'use strict';
 
@@ -256,7 +256,7 @@
     { name: 'linkedin', hint: 'open profile', run: open(LINKS.linkedin) },
     { name: 'email', hint: 'copy address', run: async () => { out.textContent = (await copyEmail()) ? `copied ${LINKS.email}` : LINKS.email; } },
     { name: 'agent-auditor', hint: 'live demo', run: open('https://agentauditor-kappa.vercel.app') },
-    { name: 'whoami', hint: 'print', run: () => { out.textContent = 'Nizar Faris: software & AI engineer, Ohio State.\nInterests: AI systems · software engineering · quant tech.'; } },
+    { name: 'whoami', hint: 'print', run: () => { out.textContent = 'Nizar A. Faris: software & AI engineer, Ohio State.\nInterests: AI systems · software engineering · quant tech.'; } },
     { name: 'top', hint: 'scroll to top', run: () => { palette.close(); scrollTo({ top: 0 }); } },
   ];
   let filtered = commands, sel = 0;

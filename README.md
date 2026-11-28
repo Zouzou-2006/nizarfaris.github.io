@@ -1,6 +1,6 @@
 # nizarfaris.github.io
 
-Personal portfolio of Nizar Faris. Live at https://zouzou-2006.github.io/nizarfaris.github.io/
+Personal portfolio of Nizar A. Faris. Live at https://zouzou-2006.github.io/nizarfaris.github.io/
 
 Plain HTML, CSS, and JavaScript, with no build step and no dependencies. GitHub Pages serves the repo root.
 

@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nizar Faris — Software &amp; AI Engineer</title>
-  <meta name="description" content="Nizar Faris is an engineering student at The Ohio State University and a software developer building AI systems, full-stack applications, and agent infrastructure.">
-  <meta name="author" content="Nizar Faris">
+  <title>Nizar A. Faris — Software &amp; AI Engineer</title>
+  <meta name="description" content="Nizar A. Faris is a Computer Science and Engineering student at The Ohio State University building AI systems, full-stack software, and agent infrastructure.">
+  <meta name="author" content="Nizar A. Faris">
   <meta name="theme-color" content="#08090D">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://zouzou-2006.github.io/nizarfaris.github.io/">
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Nizar Faris — Software &amp; AI Engineer">
+  <meta property="og:title" content="Nizar A. Faris — Software &amp; AI Engineer">
   <meta property="og:description" content="Engineering student at Ohio State building AI systems, full-stack software, and agent infrastructure.">
   <meta property="og:url" content="https://zouzou-2006.github.io/nizarfaris.github.io/">
   <meta property="og:image" content="https://zouzou-2006.github.io/nizarfaris.github.io/assets/og.png">
@@ -32,7 +32,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Nizar Faris",
+    "name": "Nizar A. Faris",
+    "alternateName": "Nizar Faris",
     "url": "https://zouzou-2006.github.io/nizarfaris.github.io/",
     "jobTitle": "Computer Science and Engineering student",
     "alumniOf": [
@@ -127,7 +128,7 @@
             Open to internships · Columbus, OH
           </p>
           <h1 id="hero-title" class="hero-title reveal">
-            Nizar Faris<span class="caret" aria-hidden="true"></span>
+            Nizar A. Faris<span class="caret" aria-hidden="true"></span>
           </h1>
           <p class="hero-role reveal">Software &amp; AI engineer · The Ohio State University</p>
           <p class="hero-lede reveal">
@@ -196,7 +197,7 @@
             </p>
             <p>
               I'm now studying Computer Science and Engineering at The Ohio State University. Outside class I'm on the
-              Quant Trading Team and the Builders Cohort of the university's crypto club, and I spend a lot of time at hackathons. My recent work
+              Quant Trading Team and the Builders Cohort of the Blockchain Club at Ohio State, and I spend a lot of time at hackathons. My recent work
               is about <strong>AI agents that handle money safely</strong>: I was technical lead on Agent Auditor at the
               UBC 2026 Hackathon and built Forge's backend for the club's prep hackathon.
             </p>
@@ -243,7 +244,6 @@
             <article class="tl-body card">
               <p class="tl-kind">Activity</p>
               <h3>Member, Quant Trading Team &amp; Builders Cohort</h3>
-              <!-- TODO(nizar): your resume calls this "Ohio State University Crypto Club"; the website you built uses "Blockchain Club at Ohio State". Pick one name for both. -->
               <p class="tl-org">Blockchain Club at Ohio State</p>
               <ul class="bullets">
                 <li><strong>Quant Trading Team:</strong> develop strategy logic and work through backtesting and evaluation with the team.</li>
@@ -350,7 +350,6 @@
                 <li><b>The agent never holds the key.</b> It can only file orders. A separate gateway holds the only key and signs only orders that pass the rules.</li>
                 <li><b>The chain is the evidence.</b> QuickNode Streams reads every USDC payment that leaves the wallet, including ones that skipped the gateway, so a stolen key gets flagged within about a second.</li>
                 <li><b>Money as integers.</b> Amounts are stored in USDC base units and never as floating-point numbers.</li>
-                <!-- TODO(nizar): resume says 456 tests, repo README says 459; "450+" is used here until you confirm. -->
                 <li><b>Tests as a gate.</b> 450+ tests run in CI and in a pre-commit hook, so nothing merges without passing.</li>
               </ul>
               <ul class="tags" aria-label="Technologies">
@@ -368,12 +367,20 @@
         <article class="case case--compact reveal" style="--accent:#D9572B" aria-labelledby="p-forge">
           <div class="case-head">
             <div>
-              <p class="case-kicker">OSU Crypto Club prep hackathon · Nov 2026</p>
+              <p class="case-kicker">Blockchain Club prep hackathon · Nov 2026</p>
               <h3 id="p-forge">Forge: AI Labor Exchange</h3>
               <p class="case-tagline">Give it an objective, a budget, and a deadline. An orchestrator agent hires a team of specialist agents through live auditions, then runs and reviews their work.</p>
             </div>
             <span class="status status--mvp">MVP</span>
           </div>
+
+          <figure class="case-media">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>Forge · local build</em></div>
+              <img src="assets/projects/forge.png" width="1440" height="900" loading="lazy" decoding="async"
+                   alt="Forge landing page: 'Hire AI agents that earn the job', with a live audition panel comparing three research agents by price and time.">
+            </div>
+          </figure>
           <div class="case-body">
             <div class="case-col">
               <h4>What I built</h4>
@@ -401,6 +408,52 @@
           </div>
         </article>
 
+        <!-- Blockchain Club website -->
+        <article class="case case--compact reveal" style="--accent:#BB0000" aria-labelledby="p-blk">
+          <div class="case-head">
+            <div>
+              <p class="case-kicker">Blockchain Club at Ohio State · Nov 2026 · Solo build</p>
+              <h3 id="p-blk">Club website</h3>
+              <p class="case-tagline">The club's official site: who they are, events, projects, team, sponsors, and how to join, with an interactive 3D blockchain you can mine in the browser.</p>
+            </div>
+            <span class="status status--mvp">Deploy pending</span>
+          </div>
+
+          <figure class="case-media">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>Blockchain Club at Ohio State · local build</em></div>
+              <img src="assets/projects/blockchain-club.png" width="1440" height="900" loading="lazy" decoding="async"
+                   alt="Blockchain Club at Ohio State homepage: 'Building the Future of Blockchain at Ohio State' beside a 3D chain of hashed blocks on a scarlet network.">
+            </div>
+          </figure>
+
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem</h4>
+              <p>Officers change from year to year, and the site has to stay current without anyone editing layout code.</p>
+              <h4>What I built</h4>
+              <ul class="bullets">
+                <li>The whole site, in <strong>Next.js 16, React 19, and TypeScript</strong>, with a three.js hero where visitors can drag a block and mine the next one.</li>
+                <li>Typed content files for events, projects, team, sponsors, and photos, each with a copyable example at the top.</li>
+              </ul>
+            </div>
+            <div class="case-col">
+              <h4>Key decisions</h4>
+              <ul class="decisions">
+                <li><b>Content can't break the site.</b> A bad event date fails the build and names the event. Events move to "Past" on their own after they end.</li>
+                <li><b>Missing links degrade gracefully.</b> A link set to <code>null</code> shows as "coming soon" text until its URL is added.</li>
+                <li><b>One check before merge.</b> Lint, typecheck, tests for the hashing and chain code, and a production build.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind 4</li><li>three.js</li><li>Motion</li>
+              </ul>
+              <div class="case-links">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/osucryptoclub/blockchain-club-ohio-state" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Source</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <!-- Project grid -->
         <div class="proj-grid">
           <article class="proj card reveal" aria-labelledby="p-algo">
@@ -415,17 +468,6 @@
             <a class="proj-link" href="https://github.com/Zouzou-2006/AlgoVision-MakeUC-2025-" target="_blank" rel="noopener">Source <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
 
-          <article class="proj card reveal" aria-labelledby="p-blk">
-            <div class="proj-top">
-              <p class="case-kicker">Blockchain Club · Solo build</p>
-              <span class="status status--mvp">Deploy pending</span>
-            </div>
-            <h3 id="p-blk">Club website</h3>
-            <p>The club's official site, covering who they are, events, projects, team, and how to join.</p>
-            <p class="proj-detail">Officers edit content in typed files without touching the layout. Events move to "Past" on their own, and links that don't exist yet show as "coming soon".</p>
-            <ul class="tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>three.js</li></ul>
-            <a class="proj-link" href="https://github.com/osucryptoclub/blockchain-club-ohio-state" target="_blank" rel="noopener">Source <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </article>
 
           <article class="proj card reveal" aria-labelledby="p-sentinel">
             <div class="proj-top">
