@@ -126,15 +126,15 @@ kbd {
 }
 .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 
-.brand { display: flex; align-items: center; gap: 10px; font-family: var(--f-mono); font-size: 14px; }
+.brand { display: flex; align-items: center; gap: 11px; }
 .brand-mark {
-  display: grid; place-items: center; width: 30px; height: 30px;
-  border: 1px solid var(--scarlet); border-radius: 7px;
-  font: 700 12px/1 var(--f-display); letter-spacing: .04em; color: var(--text);
-  background: linear-gradient(135deg, rgba(187,0,0,.35), rgba(187,0,0,.05));
-  box-shadow: 0 0 18px rgba(187,0,0,.25);
+  width: 34px; height: 34px; flex: none;
+  filter: drop-shadow(0 0 10px rgba(187,0,0,.35));
+  transition: transform .5s var(--ease);
 }
-.brand-name span { color: var(--text-3); }
+.brand:hover .brand-mark { transform: rotate(-12deg); }
+.brand-name { font: 600 16px/1 var(--f-display); letter-spacing: -.01em; color: var(--text); }
+.brand-name span { color: var(--scarlet-hi); }
 
 .nav ul { display: flex; gap: 4px; }
 .nav a {
