@@ -1,674 +1,571 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Meta Information -->
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nizar Faris | Software Developer</title>
-  
-  <!-- External Stylesheets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nizar Faris — Software &amp; AI Engineer</title>
+  <meta name="description" content="Nizar Faris is an engineering student at The Ohio State University and a software developer building AI systems, full-stack applications, and agent infrastructure.">
+  <meta name="author" content="Nizar Faris">
+  <meta name="theme-color" content="#08090D">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://zouzou-2006.github.io/nizarfaris.github.io/">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Nizar Faris — Software &amp; AI Engineer">
+  <meta property="og:description" content="Engineering student at Ohio State building AI systems, full-stack software, and agent infrastructure.">
+  <meta property="og:url" content="https://zouzou-2006.github.io/nizarfaris.github.io/">
+  <meta property="og:image" content="https://zouzou-2006.github.io/nizarfaris.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nizar Faris",
+    "url": "https://zouzou-2006.github.io/nizarfaris.github.io/",
+    "jobTitle": "Computer Science and Engineering student",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Cincinnati State Technical and Community College" }
+    ],
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "The Ohio State University" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Columbus", "addressRegion": "OH" },
+    "sameAs": [
+      "https://github.com/Zouzou-2006",
+      "https://www.linkedin.com/in/nizar-faris"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <!-- ===== ANIMATED BACKGROUND ELEMENTS ===== -->
-  <div class="grid-lines"></div>
-  <div class="glowing-orbs">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 5.5h18v13H3z M3 6l9 7 9-7"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M6 2.8h8l4 4v14.4H6z M14 2.8v4h4 M9 12h6 M9 15.5h6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M8 8h12v12H8z M16 8V4H4v12h4"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--a"></div>
+    <div class="bg-glow bg-glow--b"></div>
+    <div class="bg-noise"></div>
   </div>
-  
-  <!-- ===== MAIN CONTAINER ===== -->
-  <div class="container">
-    
-    <!-- ===== HEADER / NAVIGATION ===== -->
-    <header>
-      <!-- Brand Logo and Name -->
-      <div class="brand">
-        <div class="logo">
-          <div class="logo-inner">NF</div>
-          <div class="logo-glow"></div>
-        </div>
-        <div class="brand-text">
-          <div class="name">NIZAR FARIS</div>
-          <div class="subtitle">SOFTWARE/AI DEVELOPER</div>
-        </div>
-      </div>
-      
-      <!-- Navigation Menu -->
-      <nav>
-        <a href="#home" class="nav-link"><span class="nav-num">01</span> HOME</a>
-        <a href="#about" class="nav-link"><span class="nav-num">02</span> ABOUT</a>
-        <a href="#experience" class="nav-link"><span class="nav-num">03</span> EXPERIENCE</a>
-        <a href="#projects" class="nav-link"><span class="nav-num">04</span> PROJECTS</a>
-        <a href="#skills" class="nav-link"><span class="nav-num">05</span> SKILLS</a>
-        <a href="#contact" class="nav-link"><span class="nav-num">06</span> CONTACT</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Nizar Faris — home">
+        <span class="brand-mark">NF</span>
+        <span class="brand-name">nizar<span>.faris</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul id="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </nav>
-      
-      <!-- Mobile Menu Toggle -->
-      <div class="menu-toggle">
-        <div class="bar"></div>
-        <div class="bar"></div>
-        <div class="bar"></div>
-      </div>
-    </header>
-    
-    <!-- ===== AI CHAT BUTTON ===== -->
-    <button class="chat-button" id="chatButton" aria-label="Open AI Chat">
-      <i class="fas fa-robot"></i>
-      <span class="chat-pulse"></span>
-      <span class="chat-notification" id="chatNotification">1</span>
-    </button>
-    
-    <!-- ===== CHAT MODAL ===== -->
-    <div class="chat-modal" id="chatModal">
-      <div class="chat-container">
-        <!-- Chat Header -->
-        <div class="chat-header">
-          <div class="chat-header-info">
-            <i class="fas fa-robot"></i>
-            <div>
-              <h3>AI Assistant</h3>
-              <span class="chat-status">Online</span>
-            </div>
-          </div>
-          <button class="chat-close" id="chatClose">
-            <i class="fas fa-times"></i>
-          </button>
-        </div>
-        
-        <!-- Chat Messages -->
-        <div class="chat-messages" id="chatMessages">
-          <div class="chat-message bot-message">
-            <div class="message-avatar">
-              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3C!-- Laurel Wreath --%3E%3Cpath fill='%2300ff88' d='M70 25c-5 2-8 5-10 8l-8 4c-3 2-5 3-8 3-2 0-4-1-6-2-3-2-5-5-6-8 3 0 6 1 9 3 3 1 5 2 8 2 4 0 7-2 10-4l8-4c5-3 11-4 17-2 6 2 11 6 14 12-3-1-6-2-9-3-4-1-8-2-11-2-3 0-5 1-8 3zm60 0c5 2 8 5 10 8l8 4c3 2 5 3 8 3 2 0 4-1 6-2 3-2 5-5 6-8-3 0-6 1-9 3-3 1-5 2-8 2-4 0-7-2-10-4l-8-4c-5-3-11-4-17-2-6 2-11 6-14 12 3-1 6-2 9-3 4-1 8-2 11-2 3 0 5 1 8 3z'/%3E%3Cpath fill='%2300ff88' d='M65 30l-6 8-6 6c-2 2-5 3-8 3s-6-1-8-3c-3-2-5-5-6-9 4 2 8 3 12 3 4 0 8-1 11-3l6-6 6-8c3-4 8-7 13-8 6-1 11 0 16 3-4 0-7 1-11 3-3 2-6 4-9 7-2 2-4 5-5 8l-5-4zm70 0l6 8 6 6c2 2 5 3 8 3s6-1 8-3c3-2 5-5 6-9-4 2-8 3-12 3-4 0-8-1-11-3l-6-6-6-8c-3-4-8-7-13-8-6-1-11 0-16 3 4 0 7 1 11 3 3 2 6 4 9 7 2 2 4 5 5 8l5-4z'/%3E%3Cpath fill='%2300ff88' d='M60 35l-5 9-5 7c-2 3-5 5-9 6-3 1-7 0-10-1-3-2-6-5-7-9 4 3 9 4 14 4 5-1 9-3 12-6l5-7 5-9c2-5 6-9 11-11 5-3 11-3 17-1-4 1-8 3-11 5-4 3-7 6-9 10-1 3-2 6-3 9l-5-6zm80 0l5 9 5 7c2 3 5 5 9 6 3 1 7 0 10-1 3-2 6-5 7-9-4 3-9 4-14 4-5-1-9-3-12-6l-5-7-5-9c-2-5-6-9-11-11-5-3-11-3-17-1 4 1 8 3 11 5 4 3 7 6 9 10 1 3 2 6 3 9l5-6z'/%3E%3C!-- Head --%3E%3Cpath fill='%23ff003c' d='M100 50c-25 0-45 20-45 45v20c0 8 2 15 6 22 4 6 10 11 17 14v4c0 8 7 15 15 15h14c8 0 15-7 15-15v-4c7-3 13-8 17-14 4-7 6-14 6-22V95c0-25-20-45-45-45z'/%3E%3C!-- Nose and Features --%3E%3Cpath fill='%230ef' d='M100 105v15l-3 3c-2 2-4 3-7 3-2 0-4-1-6-3l-2-3c2 2 4 3 7 3 3 0 6-1 8-3l3-3v-12zm-15-20c-3 0-6 3-6 6s3 6 6 6 6-3 6-6-3-6-6-6zm30 0c-3 0-6 3-6 6s3 6 6 6 6-3 6-6-3-6-6-6z'/%3E%3C!-- Toga/Shoulders --%3E%3Cpath fill='%23ff003c' d='M100 165c-20 0-38-8-50-20v30c0 8 6 15 14 15h72c8 0 14-7 14-15v-30c-12 12-30 20-50 20z'/%3E%3Cpath fill='%230ef' d='M60 150c-5-5-8-10-10-16h20c2 6 5 11 10 16H60zm80 0c5-5 8-10 10-16h-20c-2 6-5 11-10 16h20z'/%3E%3C!-- Base/Pedestal --%3E%3Crect fill='%230ef' x='50' y='185' width='100' height='10' rx='2'/%3E%3Crect fill='%23ff003c' x='55' y='192' width='90' height='6' rx='1'/%3E%3C/svg%3E" alt="Ceasar" style="width: 100%; height: 100%;">
-            </div>
-            <div class="message-content">
-              <p>Hi! I'm Ceasar, Nizar's AI assistant. Ask me about his skills, projects, or experience!</p>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Chat Input -->
-        <div class="chat-input-container">
-          <input 
-            type="text" 
-            id="chatInput" 
-            class="chat-input" 
-            placeholder="Type your message..."
-            autocomplete="off"
-          >
-          <button class="chat-send" id="chatSend">
-            <i class="fas fa-paper-plane"></i>
-          </button>
-        </div>
+
+      <div class="header-actions">
+        <button class="kbd-btn" type="button" data-open-palette aria-label="Open command menu">
+          <span class="kbd-btn-label">Command</span><kbd>/</kbd>
+        </button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
       </div>
     </div>
 
-    <!-- ===== MAIN CONTENT AREA ===== -->
-    <main>
-      
-      <!-- ===== HERO SECTION ===== -->
-      <section id="home" class="hero">
-        <div class="hero-content">
-          
-          <!-- Hero Text Content -->
-          <div class="hero-text">
-            <!-- Glitch Effect Name -->
-            <div class="glitch-container">
-              <h1 class="glitch" data-text="NIZAR FARIS">NIZAR FARIS</h1>
-            </div>
-            
-            <!-- Typing Animation -->
-            <div class="typing-container">
-              <p class="typing-text">>_ <span id="typing"></span><span class="cursor">|</span></p>
-            </div>
-            
-            <!-- Hero Description -->
-            <p class="hero-desc">
-              SOFTWARE DEVELOPER BUILDING FULL-STACK & AI-POWERED SYSTEMS<br>
-              TRANSFERRING TO THE OHIO STATE UNIVERSITY FOR A B.S. IN CSE<br>
-              SEEKING SOFTWARE ENGINEERING & AI/ML INTERNSHIPS
-            </p>
-            
-            <!-- Call-to-Action Buttons -->
-            <div class="hero-btns">
-              <button class="btn btn-primary" id="see-projects">
-                <span class="btn-text">VIEW PROJECTS</span>
-                <span class="btn-glow"></span>
-              </button>
-              <a href="Nizar Faris - Resume.pdf" target="_blank" class="btn btn-secondary" download>
-                <span class="btn-text">DOWNLOAD RESUME</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Hero Visual Elements -->
-          <div class="hero-visual">
-            <!-- Thunder & Lightning Background -->
-            <div class="thunder-bg">
-              <div class="lightning" id="lightning1"></div>
-              <div class="lightning" id="lightning2"></div>
-            </div>
-            
-            <!-- Hologram Card with Profile -->
-            <div class="hologram-card">
-              <div class="hologram-inner">
-                <!-- Fire Aura Effect -->
-                <div class="hologram-fire"></div>
-                
-                <!-- Profile Image -->
-                <div class="hologram-face">
-                  <img src="Screenshot_6-11-2025_02916_gemini.google.com.jpeg" alt="Nizar Faris - Software Developer" />
-                </div>
-                
-                <!-- Glow Overlay -->
-                <div class="hologram-glow"></div>
-                
-                <!-- Scan Lines Animation -->
-                <div class="hologram-lines">
-                  <div class="line"></div>
-                  <div class="line"></div>
-                  <div class="line"></div>
-                  <div class="line"></div>
-                </div>
-                
-                <!-- Spark Particles -->
-                <div class="spark"></div>
-                <div class="spark"></div>
-                <div class="spark"></div>
-                <div class="spark"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <!-- Scroll Indicator -->
-        <div class="scroll-indicator">
-          <div class="scroll-line"></div>
-          <div class="scroll-text">SCROLL</div>
-        </div>
-      </section>
-
-      <!-- ===== ABOUT SECTION ===== -->
-      <section id="about">
-        <!-- Section Header -->
-        <div class="section-header">
-          <h2><span class="section-num">01</span> ABOUT ME</h2>
-          <div class="section-line"></div>
-        </div>
-        
-        <!-- About Content -->
-        <div class="about-content">
-          <!-- Text Content -->
-          <div class="about-text">
-            <p class="cyber-text">
-              > I am a <span class="highlight">Software Developer</span> with hands-on production experience in
-              <span class="highlight">ASP.NET MVC/C#</span>, <span class="highlight">SQL Server</span>,
-              and full-stack development across <span class="highlight">Node.js, React, and TypeScript</span>.
-            </p>
-            <p class="cyber-text">
-              > Proven ability to build reliable, scalable software through real internal systems and multiple
-              full-stack projects. Strong understanding of <span class="highlight">SDLC</span>,
-              <span class="highlight">Agile/Scrum</span>, and <span class="highlight">version control</span>.
-            </p>
-            <p class="cyber-text">
-              > Recognized for <span class="highlight">problem-solving</span>, <span class="highlight">collaboration</span>,
-              and <span class="highlight">technical excellence</span> — 4.0 GPA, Dean's List every semester. Currently
-              transferring to <span class="highlight">The Ohio State University</span> for a B.S. in Computer Science
-              and Engineering while seeking software engineering, full-stack, or AI/ML internships.
-            </p>
-
-            <!-- Status Information -->
-            <div class="status-board">
-              <div class="status-item">
-                <div class="status-label">CURRENT STATUS</div>
-                <div class="status-value">SEEKING INTERNSHIPS</div>
-              </div>
-              <div class="status-item">
-                <div class="status-label">LOCATION</div>
-                <div class="status-value">COLUMBUS, OH</div>
-              </div>
-              <div class="status-item">
-                <div class="status-label">EDUCATION</div>
-                <div class="status-value">B.S. CSE @ OHIO STATE</div>
-              </div>
-              <div class="status-item">
-                <div class="status-label">GPA</div>
-                <div class="status-value">4.0 / 4.0 · DEAN'S LIST</div>
-              </div>
-            </div>
-          </div>
-          
-          <!-- Code Window Visual -->
-          <div class="about-visual">
-            <div class="code-window">
-              <div class="window-header">
-                <div class="window-controls">
-                  <span class="control close"></span>
-                  <span class="control minimize"></span>
-                  <span class="control maximize"></span>
-                </div>
-                <div class="window-title">about_me.cs</div>
-              </div>
-              <div class="code-content">
-                <div class="code-line"><span class="line-num">1</span><span class="code-keyword">public class</span> <span class="code-class">SoftwareDeveloper</span></div>
-                <div class="code-line"><span class="line-num">2</span>{</div>
-                <div class="code-line"><span class="line-num">3</span>  <span class="code-keyword">public string</span> Name = <span class="code-string">"Nizar A. Faris"</span>;</div>
-                <div class="code-line"><span class="line-num">4</span>  <span class="code-keyword">public string</span> Title = <span class="code-string">"Software Developer"</span>;</div>
-                <div class="code-line"><span class="line-num">5</span>  <span class="code-keyword">public string[]</span> Skills = {<span class="code-string">"C#"</span>, <span class="code-string">".NET"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"React"</span>, <span class="code-string">"TypeScript"</span>, <span class="code-string">"Python"</span>};</div>
-                <div class="code-line"><span class="line-num">6</span>  <span class="code-keyword">public string</span> Employer = <span class="code-string">"Cincinnati State"</span>;</div>
-                <div class="code-line"><span class="line-num">7</span>  <span class="code-keyword">public string</span> Education = <span class="code-string">"Ohio State University - CSE"</span>;</div>
-                <div class="code-line"><span class="line-num">8</span></div>
-                <div class="code-line"><span class="line-num">9</span>  <span class="code-keyword">public void</span> <span class="code-function">BuildProjects</span>()</div>
-                <div class="code-line"><span class="line-num">10</span>  {</div>
-                <div class="code-line"><span class="line-num">11</span>    <span class="code-comment">// Creating reliable, scalable software</span></div>
-                <div class="code-line"><span class="line-num">12</span>    <span class="code-function">ApplySDLC</span>();</div>
-                <div class="code-line"><span class="line-num">13</span>    <span class="code-function">DebugAndTest</span>();</div>
-                <div class="code-line"><span class="line-num">14</span>    <span class="code-function">DeliverExcellence</span>();</div>
-                <div class="code-line"><span class="line-num">15</span>  }</div>
-                <div class="code-line"><span class="line-num">16</span>}</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== EXPERIENCE SECTION ===== -->
-      <section id="experience">
-        <!-- Section Header -->
-        <div class="section-header">
-          <h2><span class="section-num">02</span> EXPERIENCE</h2>
-          <div class="section-line"></div>
-        </div>
-
-        <!-- Experience List -->
-        <div class="experience-list">
-          <div class="experience-item">
-            <div class="experience-header">
-              <div>
-                <h3 class="experience-role">Software Developer</h3>
-                <div class="experience-company">Cincinnati State Technical &amp; Community College</div>
-              </div>
-              <div class="experience-meta">
-                <div class="experience-dates">January 2026 – Present</div>
-                <div class="experience-location">Cincinnati, OH</div>
-              </div>
-            </div>
-            <ul class="experience-bullets">
-              <li>Develop and maintain internal web applications using ASP.NET MVC and C# within an Agile/Scrum team, working across the full software development lifecycle.</li>
-              <li>Build and maintain SQL Server database solutions that support internal college systems and applications.</li>
-              <li>Create reporting dashboards in Power BI and Tableau to make operational data accessible to staff and stakeholders.</li>
-            </ul>
-          </div>
-
-          <div class="experience-item">
-            <div class="experience-header">
-              <div>
-                <h3 class="experience-role">Sales Associate</h3>
-                <div class="experience-company">The Home Depot</div>
-              </div>
-              <div class="experience-meta">
-                <div class="experience-dates">2024 – Present</div>
-                <div class="experience-location">Cincinnati, OH</div>
-              </div>
-            </div>
-            <ul class="experience-bullets">
-              <li>Deliver customer service in a high-volume retail environment while maintaining accuracy under time pressure.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== PROJECTS SECTION ===== -->
-      <section id="projects">
-        <!-- Section Header -->
-        <div class="section-header">
-          <h2><span class="section-num">03</span> PROJECTS</h2>
-          <div class="section-line"></div>
-        </div>
-        
-        <!-- Projects Grid -->
-        <div class="projects-grid">
-
-          <!-- Project 1: AlgoVision -->
-          <div class="project-card" data-url="https://github.com/Zouzou-2006/AlgoVision-MakeUC-2025-">
-              <div class="project-header">
-                <h3>AlgoVision — Code-Structure Visualizer</h3>
-                <div class="project-links">
-                  <a href="https://github.com/Zouzou-2006/AlgoVision-MakeUC-2025-" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                  <a href="https://github.com/Zouzou-2006/AlgoVision-MakeUC-2025-" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                </div>
-              </div>
-              <p class="project-desc">
-                Built at MakeUC 2025: a browser-based tool that parses Python and C# source code and renders control-flow graphs, call graphs, and class diagrams. Engineered a client-side pipeline using Tree-sitter (WASM) and a Web Worker to build a language-agnostic intermediate representation rendered as Mermaid diagrams, with the Monaco editor for code input.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">React</span>
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">Vite</span>
-                <span class="tech-tag">Tree-sitter</span>
-                <span class="tech-tag">Monaco Editor</span>
-              </div>
-              <div class="project-glow"></div>
-            </div>
-
-          <!-- Project 2: Pantry Pal -->
-          <div class="project-card">
-              <div class="project-header">
-                <h3>Pantry Pal — Pantry Scanner &amp; Inventory App</h3>
-              </div>
-              <p class="project-desc">
-                Capstone project (team of 4) at Cincinnati State. Co-developed the front-end of a pantry-scanner application that identifies pantry items and automatically adds them to a user's food inventory, including a QR-code workflow that lets users open the scanner on a mobile device and add items via the phone camera.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Capstone</span>
-                <span class="tech-tag">Team of 4</span>
-                <span class="tech-tag">Agile/Scrum</span>
-                <span class="tech-tag">QR Workflow</span>
-              </div>
-              <div class="project-glow"></div>
-            </div>
-
-          <!-- Project 3: Axel's GPR -->
-          <div class="project-card">
-              <div class="project-header">
-                <h3>Axel's GPR — Full-Stack Web Application</h3>
-              </div>
-              <p class="project-desc">
-                Built a full-stack business website with a Node.js/Express REST API that persists customer estimate requests to MongoDB through Mongoose. Secured the admin dashboard and estimate-listing routes with HTTP Basic Authentication and environment-based configuration, and implemented a rule-based bilingual (English/Spanish) support assistant.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Node.js</span>
-                <span class="tech-tag">Express</span>
-                <span class="tech-tag">MongoDB</span>
-                <span class="tech-tag">REST API</span>
-              </div>
-              <div class="project-glow"></div>
-            </div>
-
-          <!-- Project 4: VehicleRental -->
-          <div class="project-card">
-              <div class="project-header">
-                <h3>VehicleRental — Java OOP Application</h3>
-              </div>
-              <p class="project-desc">
-                Built a Java vehicle-rental system with an object-oriented class hierarchy — a base vehicle class extended by car, motorbike, and trailer types — with JDBC connectivity to a SQL Server database.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Java</span>
-                <span class="tech-tag">JDBC</span>
-                <span class="tech-tag">SQL Server</span>
-                <span class="tech-tag">OOP</span>
-              </div>
-              <div class="project-glow"></div>
-            </div>
-        </div>
-      </section>
-
-      <!-- ===== SKILLS SECTION ===== -->
-      <section id="skills">
-        <!-- Section Header -->
-        <div class="section-header">
-          <h2><span class="section-num">04</span> SKILLS MATRIX</h2>
-          <div class="section-line"></div>
-        </div>
-        
-        <!-- Skills Container -->
-        <div class="skills-container">
-
-          <!-- Programming Languages -->
-          <div class="skill-category">
-            <h3>LANGUAGES</h3>
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-name">C#</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="90"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">PYTHON</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="90"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">SQL</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="88"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">JAVA</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="85"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">TYPESCRIPT</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="80"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">JAVASCRIPT</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="80"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">C++</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="75"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">C</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="75"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">HTML/CSS</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="75"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Frameworks & Libraries -->
-          <div class="skill-category">
-            <h3>FRAMEWORKS &amp; LIBRARIES</h3>
-            <div class="skill-items">
-              <div class="skill-item">
-                <div class="skill-name">ASP.NET MVC</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="90"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">.NET</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="88"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">PANDAS</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="85"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">REACT</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="80"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">NODE.JS</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="80"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">EXPRESS</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="78"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-name">PYTORCH</div>
-                <div class="skill-bar">
-                  <div class="skill-level" data-level="78"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Databases -->
-          <div class="skill-category">
-            <h3>DATABASES</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">SQL SERVER</span>
-              <span class="skill-tag">POSTGRESQL</span>
-              <span class="skill-tag">MONGODB</span>
-            </div>
-          </div>
-
-          <!-- Tools & Practices -->
-          <div class="skill-category">
-            <h3>TOOLS &amp; PRACTICES</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">GIT</span>
-              <span class="skill-tag">REST APIS</span>
-              <span class="skill-tag">POWER BI</span>
-              <span class="skill-tag">TABLEAU</span>
-              <span class="skill-tag">AGILE/SCRUM</span>
-              <span class="skill-tag">SDLC</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===== CONTACT SECTION ===== -->
-      <section id="contact">
-        <!-- Section Header -->
-        <div class="section-header">
-          <h2><span class="section-num">05</span> CONTACT</h2>
-          <div class="section-line"></div>
-        </div>
-        
-        <!-- Contact Content -->
-        <div class="contact-content">
-          
-          <!-- Contact Information -->
-          <div class="contact-info">
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-              <div class="contact-details">
-                <div class="contact-label">EMAIL</div>
-                <div class="contact-value">farisnizaradam@gmail.com</div>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div class="contact-details">
-                <div class="contact-label">LOCATION</div>
-                <div class="contact-value">Columbus, OH</div>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
-              <div class="contact-details">
-                <div class="contact-label">PHONE</div>
-                <div class="contact-value">(513) 462-9937</div>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
-              <div class="contact-details">
-                <div class="contact-label">EDUCATION</div>
-                <div class="contact-value">B.S. Computer Science & Engineering - Ohio State</div>
-              </div>
-            </div>
-            
-            <!-- Social Media Links -->
-            <div class="social-links">
-              <a href="https://github.com/Zouzou-2006" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
-              <a href="https://www.linkedin.com/in/nizar-faris-bb1abb323/" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
-            </div>
-          </div>
-          
-          <!-- Contact Form -->
-          <div class="contact-form">
-            <form id="cyber-form">
-              <div class="form-group">
-                <label for="name">NAME</label>
-                <input type="text" id="name" name="name" required>
-              </div>
-              <div class="form-group">
-                <label for="email">EMAIL ADDRESS</label>
-                <input type="email" id="email" name="email" required>
-              </div>
-              <div class="form-group">
-                <label for="subject">SUBJECT LINE</label>
-                <input type="text" id="subject" name="subject" required>
-              </div>
-              <div class="form-group">
-                <label for="message">MESSAGE CONTENT</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary">
-                <span class="btn-text">SEND MESSAGE</span>
-                <span class="btn-glow"></span>
-              </button>
-            </form>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- ===== FOOTER ===== -->
-    <footer>
-      <div class="footer-content">
-        <!-- Footer Text -->
-        <div class="footer-text">
-          <div class="footer-logo">NF</div>
-          <div class="footer-copy">© 2025 NIZAR A. FARIS. ALL SYSTEMS OPERATIONAL.</div>
-        </div>
-        
-        <!-- Footer Navigation -->
-        <div class="footer-nav">
-          <a href="#home">HOME</a>
-          <a href="#about">ABOUT</a>
-          <a href="#experience">EXPERIENCE</a>
-          <a href="#projects">PROJECTS</a>
-          <a href="#skills">SKILLS</a>
-          <a href="#contact">CONTACT</a>
-        </div>
-      </div>
-      
-      <!-- Terminal Style Footer -->
-      <div class="terminal">
-        <div class="terminal-header">
-          <div class="terminal-title">system_monitor.exe</div>
-        </div>
-        <div class="terminal-content">
-          <div class="terminal-line">> Initializing portfolio systems...</div>
-          <div class="terminal-line">> Software Developer @ Cincinnati State | Transferring to Ohio State</div>
-          <div class="terminal-line">> .NET/C# | SQL | React | TypeScript | Full-Stack</div>
-          <div class="terminal-line">> All systems operational. Ready for connection.</div>
-          <div class="terminal-line">> <span class="blink">_</span></div>
-        </div>
-      </div>
-    </footer>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <ul>
+      <li><a href="#about"><span>01</span>About</a></li>
+      <li><a href="#experience"><span>02</span>Experience</a></li>
+      <li><a href="#projects"><span>03</span>Projects</a></li>
+      <li><a href="#education"><span>04</span>Education</a></li>
+      <li><a href="#contact"><span>05</span>Contact</a></li>
+    </ul>
+    <div class="mobile-menu-links">
+      <a href="Nizar%20Faris%20-%20Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="https://github.com/Zouzou-2006" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/nizar-faris" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
   </div>
 
-  <!-- ===== EXTERNAL SCRIPTS ===== -->
-  <script src="script.js"></script>
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hud-label reveal">
+            <span class="dot dot--live" aria-hidden="true"></span>
+            Open to internships · Columbus, OH
+          </p>
+          <h1 id="hero-title" class="hero-title reveal">
+            Nizar Faris<span class="caret" aria-hidden="true"></span>
+          </h1>
+          <p class="hero-role reveal">Software &amp; AI engineer · The Ohio State University</p>
+          <p class="hero-lede reveal">
+            I build software that has to be right: an AI assistant inside a college's program-review system,
+            and controls that stop an AI agent from paying anyone it shouldn't.
+            I'm most interested in AI systems, software engineering, and quantitative technology.
+          </p>
+
+          <div class="hero-ctas reveal">
+            <a class="btn btn--primary" href="#projects">View work
+              <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="Nizar%20Faris%20-%20Resume.pdf" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-file"/></svg>Resume</a>
+            <div class="icon-links">
+              <a class="icon-link" href="https://github.com/Zouzou-2006" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg aria-hidden="true"><use href="#i-github"/></svg></a>
+              <a class="icon-link" href="https://www.linkedin.com/in/nizar-faris" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+              <a class="icon-link" href="mailto:farisnizaradam@gmail.com" aria-label="Email">
+                <svg aria-hidden="true"><use href="#i-mail"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="hud-frame">
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+            <canvas id="hero-canvas"></canvas>
+            <div class="hud-readout hud-readout--top">
+              <span>SYS/NF-01</span><span id="hud-clock">--:--:-- EST</span>
+            </div>
+            <div class="hud-readout hud-readout--bottom">
+              <span>39.99°N 83.01°W</span><span>NODES <b id="hud-nodes">0</b></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- At-a-glance readouts -->
+      <div class="wrap">
+        <dl class="glance reveal">
+          <div><dt>Studying</dt><dd>B.S. CSE · Ohio State · May 2029</dd></div>
+          <div><dt>Recent role</dt><dd>Software Developer Co-op · Cincinnati State</dd></div>
+          <div><dt>Club</dt><dd>Quant Trading Team · Builders Cohort</dd></div>
+          <div><dt>Latest build</dt><dd>Agent Auditor · Technical lead</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-idx">01 / about</p>
+          <h2 id="about-title">Engineer first, student always.</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I started at Cincinnati State in Software Engineering Technology, finished the associate degree
+              with a 4.0, and made the Dean's List every term. During my co-op as a software developer at the
+              college, I built an <strong>AI assistant service in C#/.NET</strong> from scratch for its program-review
+              system. It launched on the Gemini API, and I later migrated it to Azure OpenAI.
+            </p>
+            <p>
+              I'm now studying Computer Science and Engineering at The Ohio State University. Outside class I'm on the
+              Quant Trading Team and the Builders Cohort of the university's crypto club, and I spend a lot of time at hackathons. My recent work
+              is about <strong>AI agents that handle money safely</strong>: I was technical lead on Agent Auditor at the
+              UBC 2026 Hackathon and built Forge's backend for the club's prep hackathon.
+            </p>
+            <p>
+              I like problems where correctness matters, such as payments, data, and systems other people depend on,
+              which is what draws me to quantitative technology.
+            </p>
+          </div>
+
+          <aside class="focus reveal" aria-label="Focus areas">
+            <p class="mono-label">// focus</p>
+            <ul class="focus-list">
+              <li><span class="focus-k">AI systems</span><span class="focus-v">agents, guardrails, LLM orchestration</span></li>
+              <li><span class="focus-k">Software eng.</span><span class="focus-v">full-stack, APIs, databases, testing</span></li>
+              <li><span class="focus-k">Quant tech</span><span class="focus-v">strategy logic, backtesting, financial controls</span></li>
+            </ul>
+            <p class="mono-label">// toolkit</p>
+            <dl class="toolkit">
+              <div><dt>Languages</dt><dd>C#, Python, Java, TypeScript, JavaScript, SQL, C, C++</dd></div>
+              <div><dt>Frameworks</dt><dd>ASP.NET Core MVC, .NET, FastAPI, Next.js, React, Node.js, Express, Razor, Bootstrap</dd></div>
+              <div><dt>Data</dt><dd>SQL Server, PostgreSQL (Supabase), SQLAlchemy, MongoDB (Mongoose), JDBC</dd></div>
+              <div><dt>AI &amp; Web3</dt><dd>Azure OpenAI, Gemini API, OpenAI API, Claude API, Power BI, Tableau, Solana, x402</dd></div>
+              <div><dt>Tools</dt><dd>Git, GitHub Actions, Vitest, Visual Studio, VS Code, Vite, REST APIs, Agile/Scrum</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-idx">02 / experience</p>
+          <h2 id="exp-title">Where I've shipped.</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-meta">
+              <span class="tl-date">Fall 2026 — Present</span>
+              <span class="tl-loc">Columbus, OH</span>
+            </div>
+            <article class="tl-body card">
+              <p class="tl-kind">Activity</p>
+              <h3>Member, Quant Trading Team &amp; Builders Cohort</h3>
+              <!-- TODO(nizar): your resume calls this "Ohio State University Crypto Club"; the website you built uses "Blockchain Club at Ohio State". Pick one name for both. -->
+              <p class="tl-org">Blockchain Club at Ohio State</p>
+              <ul class="bullets">
+                <li><strong>Quant Trading Team:</strong> develop strategy logic and work through backtesting and evaluation with the team.</li>
+                <li><strong>Builders Cohort:</strong> on the Collectors team of the club's Research Pipeline project. Built Forge for the club's prep hackathon and lead a club team at the UBC 2026 Hackathon.</li>
+                <li>Built the club's official website in Next.js and TypeScript. Content lives in typed files, so officers can update it with a pull request.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-meta">
+              <span class="tl-date">Feb 2026 — Present</span>
+              <span class="tl-loc">Client work</span>
+            </div>
+            <article class="tl-body card">
+              <h3>Web Developer</h3>
+              <p class="tl-org">Axel's GPR · live site for a painting and renovation business</p>
+              <ul class="bullets">
+                <li>Built a <strong>Node.js/Express/MongoDB REST API</strong> for estimates, bookings, and gallery uploads, secured with Basic Auth.</li>
+                <li>Built a bilingual rule-based customer chatbot with 11 keyword-defined intents and automatic Spanish detection.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Node.js</li><li>Express</li><li>MongoDB</li><li>Mongoose</li><li>REST</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-meta">
+              <span class="tl-date">Jan 2026 — Aug 2026</span>
+              <span class="tl-loc">Cincinnati, OH</span>
+            </div>
+            <article class="tl-body card">
+              <h3>Software Developer Co-op</h3>
+              <p class="tl-org">Cincinnati State Technical and Community College</p>
+              <ul class="bullets">
+                <li>Built from scratch an <strong>AI assistant service in C#/.NET</strong> that answers user questions in PreDAQ, the college's program-review system. Launched on the Gemini API, later migrated to <strong>Azure OpenAI</strong>.</li>
+                <li>Built <strong>ASP.NET Core MVC</strong> features in C# and SQL Server, including role- and status-based review visibility.</li>
+                <li>Built Power BI and Tableau dashboards for staff and wrote Python automation tools.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>C#</li><li>.NET</li><li>ASP.NET Core MVC</li><li>SQL Server</li><li>Azure OpenAI</li><li>Gemini API</li><li>Power BI</li><li>Python</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-meta">
+              <span class="tl-date">Dec 2024 — Present</span>
+              <span class="tl-loc">Part-time</span>
+            </div>
+            <article class="tl-body card card--quiet">
+              <h3>Sales Associate, Flooring &amp; Millwork</h3>
+              <p class="tl-org">The Home Depot</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects" aria-labelledby="proj-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-idx">03 / projects</p>
+          <h2 id="proj-title">Selected work.</h2>
+          <p class="section-sub">Each project below lists what it does, what I built myself, and how far along it is.</p>
+        </header>
+
+        <!-- Agent Auditor -->
+        <article class="case reveal" style="--accent:#BB0000" aria-labelledby="p-aa">
+          <div class="case-head">
+            <div>
+              <p class="case-kicker">UBC 2026 Hackathon · Nov 2026 · Technical lead, team of 4</p>
+              <h3 id="p-aa">Agent Auditor</h3>
+              <p class="case-tagline">Internal controls for an AI agent that spends money: hard rules before it pays, an independent on-chain check after.</p>
+            </div>
+            <span class="status status--live">Live on Solana devnet</span>
+          </div>
+
+          <figure class="case-media">
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><em>agentauditor-kappa.vercel.app</em></div>
+              <img src="assets/projects/agent-auditor.png" width="1440" height="900" loading="lazy" decoding="async"
+                   alt="Agent Auditor dashboard listing recent agent payments, each marked booked, flagged, or blocked, with order, payment, and delivery checks.">
+            </div>
+          </figure>
+
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem</h4>
+              <p>An AI agent with a wallet can be tricked by a prompt injection, have its key stolen, or pay a seller who delivers nothing. Spending limits and logs don't independently confirm that each payment was intended and that the agent got what it paid for.</p>
+              <h4>What I built</h4>
+              <ul class="bullets">
+                <li>Led the team and was its top contributor. Wrote the spec everyone built against.</li>
+                <li>Built the <strong>payment gateway</strong> the agent must use to pay in USDC on Solana: default-deny rules, human approval over $0.50, and x402 payments.</li>
+                <li>Added a guard that <strong>refuses any payment whose on-chain memo doesn't match its order</strong>, so every payment can be traced back.</li>
+                <li>Designed the <strong>Supabase schema</strong> with row-level security, built the audit dashboard with a Claude copilot, and set up CI for the test suite.</li>
+              </ul>
+            </div>
+            <div class="case-col">
+              <h4>Key decisions</h4>
+              <ul class="decisions">
+                <li><b>The agent never holds the key.</b> It can only file orders. A separate gateway holds the only key and signs only orders that pass the rules.</li>
+                <li><b>The chain is the evidence.</b> QuickNode Streams reads every USDC payment that leaves the wallet, including ones that skipped the gateway, so a stolen key gets flagged within about a second.</li>
+                <li><b>Money as integers.</b> Amounts are stored in USDC base units and never as floating-point numbers.</li>
+                <!-- TODO(nizar): resume says 456 tests, repo README says 459; "450+" is used here until you confirm. -->
+                <li><b>Tests as a gate.</b> 450+ tests run in CI and in a pre-commit hook, so nothing merges without passing.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Next.js</li><li>TypeScript</li><li>Solana</li><li>x402</li><li>QuickNode Streams</li><li>Supabase</li><li>Claude API</li><li>Vitest</li>
+              </ul>
+              <div class="case-links">
+                <a class="btn btn--primary btn--sm" href="https://agentauditor-kappa.vercel.app" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/Zouzou-2006/Agent-Auditor" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Source</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Forge -->
+        <article class="case case--compact reveal" style="--accent:#D9572B" aria-labelledby="p-forge">
+          <div class="case-head">
+            <div>
+              <p class="case-kicker">OSU Crypto Club prep hackathon · Nov 2026</p>
+              <h3 id="p-forge">Forge: AI Labor Exchange</h3>
+              <p class="case-tagline">Give it an objective, a budget, and a deadline. An orchestrator agent hires a team of specialist agents through live auditions, then runs and reviews their work.</p>
+            </div>
+            <span class="status status--mvp">MVP</span>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>What I built</h4>
+              <ul class="bullets">
+                <li>The <strong>FastAPI backend</strong>: 19 REST endpoints and an 11-table async SQLAlchemy/PostgreSQL schema managed with Alembic.</li>
+                <li><strong>JWT/bcrypt auth</strong> and an <strong>escrow and refund ledger</strong> that holds payment until work is accepted.</li>
+                <li>The <strong>Marketplace Copilot</strong>, a keyword-intent assistant in Next.js that recommends agents, builds teams, and hires them.</li>
+              </ul>
+            </div>
+            <div class="case-col">
+              <h4>How it works</h4>
+              <ul class="decisions">
+                <li><b>Auditions.</b> A LangGraph orchestrator shortlists agents, which compete in parallel on real micro-tasks. A judge scores them on quality (60%), speed (20%), and cost (20%).</li>
+                <li><b>Replacement.</b> Any agent scoring below 6/10 is fired, its escrowed payment is refunded, and the next-best finalist is hired.</li>
+                <li><b>Simulated mode.</b> Without an API key, only the model's text is scripted. Orchestration, scoring, and escrow still run for real, so the demo can't break.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>Alembic</li><li>PostgreSQL</li><li>LangGraph</li><li>Next.js</li>
+              </ul>
+              <div class="case-links">
+                <!-- TODO(nizar): forge-ai-pitch.vercel.app returned 404 on 2026-11-28; re-add a demo link once it's live. -->
+                <a class="btn btn--ghost btn--sm" href="https://github.com/Zouzou-2006/Forge-AI" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Source</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project grid -->
+        <div class="proj-grid">
+          <article class="proj card reveal" aria-labelledby="p-algo">
+            <div class="proj-top">
+              <p class="case-kicker">MakeUC 2025 · Team</p>
+              <span class="status status--done">Prototype</span>
+            </div>
+            <h3 id="p-algo">AlgoVision</h3>
+            <p>A browser tool that parses Python and C# with Tree-sitter into an intermediate representation, then renders call graphs and control-flow graphs.</p>
+            <p class="proj-detail">I co-built it and reworked the interactive UI: the 3D graph view in Three.js, the toolbar, the layout, and rendering performance.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>Tree-sitter (WASM)</li><li>Web Workers</li><li>Three.js</li></ul>
+            <a class="proj-link" href="https://github.com/Zouzou-2006/AlgoVision-MakeUC-2025-" target="_blank" rel="noopener">Source <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="proj card reveal" aria-labelledby="p-blk">
+            <div class="proj-top">
+              <p class="case-kicker">Blockchain Club · Solo build</p>
+              <span class="status status--mvp">Deploy pending</span>
+            </div>
+            <h3 id="p-blk">Club website</h3>
+            <p>The club's official site, covering who they are, events, projects, team, and how to join.</p>
+            <p class="proj-detail">Officers edit content in typed files without touching the layout. Events move to "Past" on their own, and links that don't exist yet show as "coming soon".</p>
+            <ul class="tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>three.js</li></ul>
+            <a class="proj-link" href="https://github.com/osucryptoclub/blockchain-club-ohio-state" target="_blank" rel="noopener">Source <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="proj card reveal" aria-labelledby="p-sentinel">
+            <div class="proj-top">
+              <p class="case-kicker">Solo · Python</p>
+              <span class="status status--wip">In development</span>
+            </div>
+            <h3 id="p-sentinel">SentinelML</h3>
+            <p>An end-to-end fraud and anomaly detection system for financial transactions, built on the synthetic PaySim dataset.</p>
+            <p class="proj-detail">Planned: feature pipeline, MLflow tracking, a FastAPI service with SHAP explanations, and drift monitoring. Early stage, so there are no results to report yet.</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>MLflow</li><li>SHAP</li><li>PostgreSQL</li></ul>
+            <a class="proj-link" href="https://github.com/Zouzou-2006/SentinelML" target="_blank" rel="noopener">Source <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="proj card reveal" aria-labelledby="p-axel">
+            <div class="proj-top">
+              <p class="case-kicker">Client work · Web Developer</p>
+              <span class="status status--live">Live site</span>
+            </div>
+            <h3 id="p-axel">Axel's GPR</h3>
+            <p>The live website for a painting and renovation business, with a REST API for estimates, bookings, and gallery uploads.</p>
+            <p class="proj-detail">I built the Node.js/Express/MongoDB API behind Basic Auth, plus a bilingual chatbot with 11 keyword-defined intents and automatic Spanish detection.</p>
+            <!-- TODO(nizar): add the live site URL if you want it linked. -->
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>REST</li></ul>
+            <a class="proj-link" href="https://github.com/Zouzou-2006/Axel-s-GPR" target="_blank" rel="noopener">Source <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="proj card reveal" aria-labelledby="p-pantry">
+            <div class="proj-top">
+              <p class="case-kicker">Capstone · Team of 4</p>
+              <span class="status status--done">Complete</span>
+            </div>
+            <h3 id="p-pantry">Pantry Pal</h3>
+            <p>A pantry scanner that identifies items and adds them to the user's food inventory.</p>
+            <p class="proj-detail">I co-developed the front end and the QR-code flow that opens the scanner on a phone, so items can be added with the phone's camera. Teammates built the backend.</p>
+            <ul class="tags"><li>Front-end</li><li>Agile/Scrum</li><li>QR workflow</li></ul>
+          </article>
+
+          <article class="proj card reveal" aria-labelledby="p-vr">
+            <div class="proj-top">
+              <p class="case-kicker">Java · Coursework</p>
+              <span class="status status--done">Complete</span>
+            </div>
+            <h3 id="p-vr">VehicleRental</h3>
+            <p>A vehicle-rental system with an object-oriented class hierarchy (car, motorbike, and trailer types) backed by SQL Server through JDBC.</p>
+            <ul class="tags"><li>Java</li><li>JDBC</li><li>SQL Server</li><li>OOP</li></ul>
+            <a class="proj-link" href="https://github.com/Zouzou-2006/VehicleRental" target="_blank" rel="noopener">Source <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-idx">04 / education</p>
+          <h2 id="edu-title">Education.</h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="edu card reveal">
+            <div class="edu-top">
+              <span class="status status--live">In progress</span>
+              <span class="edu-date">Expected May 2029</span>
+            </div>
+            <h3>The Ohio State University</h3>
+            <p class="edu-degree">Bachelor of Science, Computer Science and Engineering</p>
+            <p class="edu-note">Columbus, OH</p>
+          </article>
+
+          <article class="edu card reveal">
+            <div class="edu-top">
+              <span class="status status--done">Completed</span>
+              <span class="edu-date">Aug 2026</span>
+            </div>
+            <h3>Cincinnati State Technical and Community College</h3>
+            <p class="edu-degree">Associate of Applied Science, Software Engineering Technology</p>
+            <ul class="edu-facts">
+              <li><b>4.0</b> / 4.0 GPA · Dean's List every term</li>
+              <li>Coursework: Data Structures, Algorithms, Object-Oriented Programming (Java), Database Design &amp; SQL</li>
+            </ul>
+          </article>
+
+          <article class="edu card card--quiet reveal">
+            <div class="edu-top">
+              <span class="status status--done">Certificate</span>
+              <span class="edu-date">2025</span>
+            </div>
+            <h3>AI Foundations Certificate</h3>
+            <p class="edu-degree">University of Cincinnati · Digital Futures ExLAI Program</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact card reveal">
+          <p class="section-idx">05 / contact</p>
+          <h2 id="contact-title">Let's build something that has to work.</h2>
+          <p class="contact-sub">I'm looking for software engineering, AI/ML, and quantitative technology internships. The fastest way to reach me is email.</p>
+
+          <div class="contact-row">
+            <a class="btn btn--primary" href="mailto:farisnizaradam@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>farisnizaradam@gmail.com</a>
+            <button class="btn btn--ghost" type="button" data-copy="farisnizaradam@gmail.com">
+              <svg aria-hidden="true"><use href="#i-copy"/></svg><span>Copy email</span>
+            </button>
+          </div>
+
+          <ul class="contact-links">
+            <li><a href="https://www.linkedin.com/in/nizar-faris" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+            <li><a href="https://github.com/Zouzou-2006" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+            <li><a href="Nizar%20Faris%20-%20Resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Resume (PDF)</a></li>
+            <li><a href="tel:+15134629937">(513) 462-9937</a></li>
+          </ul>
+          <p class="sr-only" role="status" aria-live="polite" id="copy-status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Nizar Faris</p>
+      <p class="mono-label">Hand-built HTML, CSS, and JS · no frameworks · press <kbd>/</kbd> for commands</p>
+    </div>
+  </footer>
+
+  <!-- ===== Command palette ===== -->
+  <dialog class="palette" id="palette" aria-label="Command menu">
+    <form method="dialog" class="palette-form" autocomplete="off">
+      <div class="palette-input">
+        <span class="prompt" aria-hidden="true">nizar@portfolio:~$</span>
+        <input id="palette-input" type="text" spellcheck="false" aria-label="Type a command"
+               role="combobox" aria-controls="palette-list" aria-expanded="true" aria-autocomplete="list"
+               placeholder="type a command or search…">
+        <kbd>esc</kbd>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox"></ul>
+      <p class="palette-out" id="palette-out" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
